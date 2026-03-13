@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAMA BARAKA Tailoring</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins, sans-serif;background:#fafafa;color:#333}
+
+/* HEADER WITH SLIDING BACKGROUND */
+header{
+height:90vh;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background-size:cover;
+background-position:center;
+animation:slideBg 20s infinite;
+}
+
+@keyframes slideBg{
+0%{background-image:url('suti 1.jpg')}
+25%{background-image:url('new1.jpg')}
+50%{background-image:url('n1.jpg')}
+75%{background-image:url('n2.jpg')}
+100%{background-image:url('n3.jpg')}
+}
+
+header .overlay{
+background:rgba(0,0,0,0.55);
+padding:40px;
+border-radius:12px;
+}
+
+header h1{margin:0;font-size:48px;letter-spacing:2px}
+header p{font-size:20px;margin-top:10px}
+
+nav{display:flex;justify-content:center;gap:25px;background:#111;padding:15px;flex-wrap:wrap;position:sticky;top:0}
+nav a{color:white;text-decoration:none;font-weight:500;font-size:15px}
+
+section{padding:70px 20px;max-width:1100px;margin:auto}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.card{background:white;padding:25px;border-radius:14px;box-shadow:0 10px 25px rgba(0,0,0,0.08);font-weight:500}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.gallery img{width:100%;border-radius:14px;height:230px;object-fit:cover}
+
+.cta{text-align:center}
+.whatsapp{display:inline-block;background:#25D366;color:white;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:15px}
+
+.phone{margin-top:10px;font-weight:500}
+
+footer{background:#111;color:white;text-align:center;padding:25px}
+.cta{
+    background-image: url('MOM.jpg'); 
+    background-size: cover; 
+    background-position: center;
+    min-height: 400px; 
+    color: white; 
+}
+</style>
+</head>
+<body>
+
+<!-- HOMEPAGE -->
+<header>
+<div class="overlay">
+<h1>MAMA BARAKA</h1>
+<p>Ushonaji wa Kisasa – Dresses, Vitenge, Sare, Dera na Suti</p>
+<a class="whatsapp" href="https://wa.me/255782817460" target="_blank">Agiza Kupitia WhatsApp</a>
+</div>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT PAGE -->
+<section id="about">
+<h2>Kuhusu MAMA BARAKA</h2>
+<p>MAMA BARAKA ni fundi mshonaji mwenye uzoefu mkubwa wa kushona nguo za kisasa na za asili. Tunashona dresses, vitenge, sare, dera, suti na nguo nyingine nyingi kulingana na mahitaji ya mteja. Kazi zetu zinajulikana kwa ubora, usafi wa ushoni na mitindo ya kisasa.</p>
+</section>
+
+<!-- SERVICES PAGE -->
+<section id="services">
+<h2>Huduma Zetu</h2>
+<div class="services">
+<div class="card">Dresses za kisasa</div>
+<img src="dress 34.PNG">
+<div class="card">Nguo za Vitenge</div>
+<img src="kitenge 02.jpg">
+<div class="card">Sare za kazi na shule</div>
+<img src="gauni 02.jpg">
+<div class="card">Dera na magauni</div>
+<img src="03.jpg">
+<div class="card">Suti za wanaume</div>
+<img src="suti 1.jpg">
+<div class="card">Marekebisho ya nguo</div>
+<img src="Marebisho 1.jpg">
+</div>
+</section>
+
+<!-- GALLERY PAGE -->
+<section id="gallery">
+<h2>Kazi Zetu</h2>
+<p>Baadhi ya kazi za ushoni zilizofanywa na MAMA BARAKA.</p>
+<table bolder="0" div class="gallery">
+<tr>
+<td><img src="suti 1.jpg" alt="Nguo 1"></td>
+<td><img src="suti 3.jpg" alt="Nguo 1"></td>
+<td><img src="suti 2.jpg" alt="Nguo 1"></td>
+</tr>
+<td><img src="new1.jpg" alt="Nguo 1"></td>
+<td><img src="new2.jpg" alt="Nguo 1"></td>
+<td><img src="new3.jpg" alt="Nguo 1"></td>
+</tr>
+<td><img src="n1.jpg" alt="Nguo 1"></td>
+<td><img src="n2.jpg" alt="Nguo 1"></td>
+<td><img src="n3.jpg" alt="Nguo 1"></td>
+</tr>
+</div>
+</table>
+</section>
+<!-- CONTACT PAGE -->
+<section id="contact" class="cta">
+<h2>Wasiliana Nasi</h2>
+<p>Kwa oda au maelezo zaidi wasiliana nasi kupitia WhatsApp au simu.</p>
+<a class="whatsapp" href="https://wa.me/255782817460" target="_blank">Chat WhatsApp</a>
+<p class="phone">Simu: 0782 817 460 / 0753 958 883</p>
+</section>
+
+<footer>
+<p>© 2026 MAMA BARAKA Tailoring – Bukoba Kagera</p>
+</footer>
+
+</body>
+</html>
